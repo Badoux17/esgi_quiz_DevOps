@@ -1,0 +1,10 @@
+services:
+    bd:
+        image: 19rc1-alpine3.23
+        expose: [3001]
+    test1:
+        build: .
+        volumes:
+            - ./src:/app/src
+volumes:
+  v1:
